@@ -1,0 +1,25 @@
+age
+trestbps
+chol
+thalach
+oldpeak
+ca
+sex_Female
+sex_Male
+cp_Asymptomatic
+cp_Atypical Angina
+cp_Non-Anginal Pain
+cp_Typical Angina
+fbs_False
+fbs_True
+restecg_LV hypertrophy
+restecg_Normal
+restecg_ST-T abnormality
+exang_No
+exang_Yes
+slope_Downsloping
+slope_Flat
+slope_Upsloping
+thal_Fixed defect
+thal_Normal
+thal_Reversible defect

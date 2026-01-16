@@ -1,0 +1,5 @@
+mild
+very mild
+severe
+immediate danger
+no disease
